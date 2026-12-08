@@ -1,0 +1,2 @@
+timestamp, temperature.gpu, fan.speed [%], power.draw [W], power.limit [W], utilization.gpu [%], utilization.memory [%], clocks.current.graphics [MHz], clocks.current.memory [MHz], memory.used [MiB], pstate, clocks_event_reasons.active
+2026/12/08 22:34:57.792, 48, 0, 40.35, 220.00, 6, 2, 2535, 10501, 2373, P0, 0x0000000000000001
