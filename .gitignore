@@ -23,6 +23,9 @@ mlartifacts/
 # Notebooks
 .ipynb_checkpoints/
 
+# Personal notes
+docs/commands.md
+
 # Editors / OS
 .idea/
 .vscode/
